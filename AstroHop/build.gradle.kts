@@ -64,9 +64,9 @@ dependencies {
 publishing {
     publications {
         register<MavenPublication>("release") {
-            groupId = if (project.group.toString() == "unspecified" || project.group.toString().isEmpty()) "com.github.loyltworks" else project.group.toString()
-            artifactId = "astrohop"
-            version = if (project.version.toString() == "unspecified") "1.0.0" else project.version.toString()
+            groupId = "com.github.loyltworks"
+            artifactId = "AstroHopGame"
+            version = "1.0.0"
 
             afterEvaluate {
                 from(components["release"])
