@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:keepScreenOn="true"
+    tools:context=".ui.AstroHopActivity">
+
+    <com.loyltworks.astrohop.game.ui.AstroHopGameView
+        android:id="@+id/gameView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/astro_hop_game_area" />
+
+    <!-- Below the HUD, so the round Back button is never covered -->
+    <include
+        android:id="@+id/stageSelect"
+        layout="@layout/astro_hop_stage_select" />
+
+    <FrameLayout
+        android:id="@+id/hud"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/hudColumn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="12dp"
+            android:layout_marginTop="6dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageButton
+                    android:id="@+id/backButton"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/astro_hop_back_circle"
+                    android:contentDescription="@string/astro_hop_back_to_play_zone"
+                    android:scaleType="center"
+                    android:src="@drawable/astro_hop_ic_back" />
+
+                <LinearLayout
+                    android:id="@+id/altitudeCapsule"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:background="@drawable/astro_hop_capsule_bg"
+                    android:minHeight="36dp"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="6dp"
+                    android:visibility="gone"
+                    tools:visibility="visible">
+
+                    <TextView
+                        android:id="@+id/altitudeText"
+                        style="@style/AstroHopText"
+                        android:fontFeatureSettings="tnum"
+                        android:maxLines="1"
+                        android:minWidth="@dimen/astro_hop_altitude_width"
+                        android:gravity="start"
+                        android:textColor="@color/astro_hop_cyan"
+                        android:textSize="10.5dp"
+                        tools:text="S1 • 840/1200" />
+
+                    <ProgressBar
+                        android:id="@+id/altitudeProgress"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="@dimen/astro_hop_altitude_width"
+                        android:layout_height="4dp"
+                        android:layout_marginTop="4dp"
+                        android:importantForAccessibility="no"
+                        android:max="200"
+                        android:progressDrawable="@drawable/astro_hop_progress"
+                        tools:progress="140" />
+                </LinearLayout>
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+
+                <LinearLayout
+                    android:id="@+id/scoreCapsule"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:background="@drawable/astro_hop_capsule_bg"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="4dp"
+                    android:visibility="gone"
+                    tools:visibility="visible">
+
+                    <TextView
+                        android:id="@+id/scoreText"
+                        style="@style/AstroHopText"
+                        android:fontFeatureSettings="tnum"
+                        android:maxLines="1"
+                        android:textSize="14dp"
+                        tools:text="1250" />
+
+                    <ImageButton
+                        android:id="@+id/muteButton"
+                        style="@style/AstroHopHudIcon"
+                        android:contentDescription="@string/astro_hop_mute"
+                        android:src="@drawable/astro_hop_ic_sound_on" />
+
+                    <ImageButton
+                        android:id="@+id/pauseButton"
+                        style="@style/AstroHopHudIcon"
+                        android:contentDescription="@string/astro_hop_pause"
+                        android:src="@drawable/astro_hop_ic_pause" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/comboChip"
+                style="@style/AstroHopText"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/astro_hop_chip_amber"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="4dp"
+                android:textColor="@color/astro_hop_ink"
+                android:textSize="12sp"
+                android:visibility="gone"
+                tools:text="x3 COMBO"
+                tools:visibility="visible" />
+        </LinearLayout>
+
+        <com.loyltworks.astrohop.game.ui.AstroHopLaserRingView
+            android:id="@+id/laserRing"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="11dp"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone"
+            tools:visibility="visible" />
+    </FrameLayout>
+
+    <include
+        android:id="@+id/pause"
+        layout="@layout/astro_hop_pause"
+        android:visibility="gone" />
+
+    <include
+        android:id="@+id/result"
+        layout="@layout/astro_hop_result"
+        android:visibility="gone" />
+</FrameLayout>

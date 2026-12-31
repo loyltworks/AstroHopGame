@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="astro_hop_stage_card_width">344dp</dimen>
+    <dimen name="astro_hop_modal_card_width">332dp</dimen>
+    <dimen name="astro_hop_altitude_width">96dp</dimen>
+    <dimen name="astro_hop_icon_button_width">40dp</dimen>
+</resources>

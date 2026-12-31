@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="astro_hop_cyan">#22D3EE</color>
+    <color name="astro_hop_mint">#34D399</color>
+    <color name="astro_hop_amber">#FBBF24</color>
+    <color name="astro_hop_coral">#FB7185</color>
+    <color name="astro_hop_ink">#0F172A</color>
+    <color name="astro_hop_space">#020617</color>
+    <color name="astro_hop_text">#FFFFFF</color>
+    <color name="astro_hop_text_soft">#E0FFFFFF</color>
+    <color name="astro_hop_text_exit">#FECDD3</color>
+    <!-- #1E1B4B at 76 / 86 / 95 percent -->
+    <color name="astro_hop_capsule">#C21E1B4B</color>
+    <color name="astro_hop_card_stage_select">#DB1E1B4B</color>
+    <color name="astro_hop_card_modal">#F21E1B4B</color>
+    <color name="astro_hop_scrim_light">#2E000000</color>
+    <color name="astro_hop_scrim_modal">#A8000000</color>
+</resources>

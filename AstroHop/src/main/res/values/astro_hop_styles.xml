@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AstroHopTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/astro_hop_space</item>
+        <item name="colorAccent">@color/astro_hop_mint</item>
+    </style>
+
+    <!-- Text. Nunito stands in for the SF Rounded font used on iOS. -->
+    <style name="AstroHopText" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">@font/astro_hop_nunito_black</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">@color/astro_hop_text</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Pill buttons -->
+    <style name="AstroHopButton" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:fontFamily">@font/astro_hop_nunito_black</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/astro_hop_ink</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:background">@drawable/astro_hop_pill</item>
+    </style>
+
+    <style name="AstroHopButton.Secondary">
+        <item name="android:fontFamily">@font/astro_hop_nunito_bold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/astro_hop_text</item>
+        <item name="android:background">@drawable/astro_hop_pill_glass</item>
+    </style>
+
+    <style name="AstroHopHudIcon" parent="">
+        <item name="android:layout_width">@dimen/astro_hop_icon_button_width</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:background">?android:attr/selectableItemBackgroundBorderless</item>
+        <item name="android:scaleType">center</item>
+    </style>
+
+    <style name="AstroHopSwitch" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:fontFamily">@font/astro_hop_nunito_bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/astro_hop_text</item>
+        <item name="android:saveEnabled">false</item>
+    </style>
+</resources>

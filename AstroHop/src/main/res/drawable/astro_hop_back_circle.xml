@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 44dp circle inside a 48dp touch target -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#40FFFFFF">
+    <item
+        android:bottom="2dp"
+        android:left="2dp"
+        android:right="2dp"
+        android:top="2dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/astro_hop_capsule" />
+            <stroke
+                android:width="1.4dp"
+                android:color="#9922D3EE" />
+        </shape>
+    </item>
+</ripple>

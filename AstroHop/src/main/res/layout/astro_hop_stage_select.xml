@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/astro_hop_scrim_light"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:paddingTop="60dp"
+    android:scrollbars="none">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="@dimen/astro_hop_stage_card_width"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginVertical="12dp"
+            android:background="@drawable/astro_hop_card_stage_select"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="20dp"
+            android:paddingBottom="12dp">
+
+            <TextView
+                style="@style/AstroHopText"
+                android:text="@string/astro_hop_title"
+                android:textSize="28sp" />
+
+            <TextView
+                android:id="@+id/stageInfoText"
+                style="@style/AstroHopText"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/astro_hop_nunito_bold"
+                android:textColor="@color/astro_hop_cyan"
+                android:textSize="12.5sp"
+                tools:text="Sky Launch • Target 1200 pt" />
+
+            <TextView
+                android:id="@+id/bestText"
+                style="@style/AstroHopText"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/astro_hop_chip_amber"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="5dp"
+                android:textColor="@color/astro_hop_ink"
+                android:textSize="11sp"
+                tools:text="BEST 1250  •  980 pt" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <include
+                    android:id="@+id/stage1"
+                    layout="@layout/astro_hop_item_stage"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1" />
+
+                <include
+                    android:id="@+id/stage2"
+                    layout="@layout/astro_hop_item_stage"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1" />
+
+                <include
+                    android:id="@+id/stage3"
+                    layout="@layout/astro_hop_item_stage"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1" />
+
+                <include
+                    android:id="@+id/stage4"
+                    layout="@layout/astro_hop_item_stage"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1" />
+
+                <include
+                    android:id="@+id/stage5"
+                    layout="@layout/astro_hop_item_stage"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <include
+                    android:id="@+id/stage6"
+                    layout="@layout/astro_hop_item_stage"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1" />
+
+                <include
+                    android:id="@+id/stage7"
+                    layout="@layout/astro_hop_item_stage"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1" />
+
+                <include
+                    android:id="@+id/stage8"
+                    layout="@layout/astro_hop_item_stage"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1" />
+
+                <include
+                    android:id="@+id/stage9"
+                    layout="@layout/astro_hop_item_stage"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1" />
+
+                <include
+                    android:id="@+id/stage10"
+                    layout="@layout/astro_hop_item_stage"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/endlessButton"
+                style="@style/AstroHopButton.Secondary"
+                android:layout_height="44dp"
+                android:background="@drawable/astro_hop_pill_endless"
+                android:fontFamily="@font/astro_hop_nunito_black"
+                android:textColor="@color/astro_hop_endless_text"
+                android:textSize="12.5sp"
+                tools:text="@string/astro_hop_endless_locked" />
+
+            <TextView
+                android:id="@+id/launchButton"
+                style="@style/AstroHopButton"
+                android:layout_height="50dp"
+                android:background="@drawable/astro_hop_pill_launch"
+                tools:text="Launch Stage 1" />
+
+            <TextView
+                android:id="@+id/stageSelectBackButton"
+                style="@style/AstroHopText"
+                android:layout_height="48dp"
+                android:layout_marginTop="4dp"
+                android:background="?android:attr/selectableItemBackground"
+                android:clickable="true"
+                android:drawableStart="@drawable/astro_hop_ic_back_small"
+                android:drawablePadding="4dp"
+                android:focusable="true"
+                android:fontFamily="@font/astro_hop_nunito_bold"
+                android:paddingHorizontal="12dp"
+                android:text="@string/astro_hop_back_to_play_zone"
+                android:textColor="@color/astro_hop_text_soft"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </FrameLayout>
+</ScrollView>

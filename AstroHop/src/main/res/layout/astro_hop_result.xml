@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Clickable, so touches never reach the game behind the scrim -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/astro_hop_scrim_modal"
+    android:clickable="true"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:focusable="true"
+    android:scrollbars="none">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/resultCard"
+            android:layout_width="@dimen/astro_hop_modal_card_width"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginVertical="12dp"
+            android:background="@drawable/astro_hop_card_mint"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/resultBackButton"
+                style="@style/AstroHopButton.Secondary"
+                android:layout_width="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginTop="0dp"
+                android:drawableStart="@drawable/astro_hop_ic_back_small"
+                android:drawablePadding="4dp"
+                android:paddingHorizontal="14dp"
+                android:text="@string/astro_hop_back"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/resultTitle"
+                style="@style/AstroHopText"
+                android:layout_marginTop="12dp"
+                android:textColor="@color/astro_hop_mint"
+                android:textSize="25sp"
+                tools:text="Stage 1 Clear!" />
+
+            <TextView
+                android:id="@+id/resultSubtitle"
+                style="@style/AstroHopText"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/astro_hop_nunito_bold"
+                android:lineSpacingExtra="2dp"
+                android:textColor="@color/astro_hop_text_soft"
+                android:textSize="13sp"
+                tools:text="Score 1250 • Altitude 1200 pt" />
+
+            <TextView
+                android:id="@+id/resultPrimaryButton"
+                style="@style/AstroHopButton"
+                android:layout_marginTop="14dp"
+                android:backgroundTint="@color/astro_hop_mint"
+                tools:text="@string/astro_hop_next_stage" />
+
+            <TextView
+                android:id="@+id/resultStagesButton"
+                style="@style/AstroHopButton.Secondary"
+                android:text="@string/astro_hop_stages" />
+        </LinearLayout>
+    </FrameLayout>
+</ScrollView>

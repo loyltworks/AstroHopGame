@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sizes for very narrow screens; see values-w360dp and values-w380dp. -->
+<resources>
+    <dimen name="astro_hop_stage_card_width">292dp</dimen>
+    <dimen name="astro_hop_modal_card_width">284dp</dimen>
+    <dimen name="astro_hop_altitude_width">72dp</dimen>
+    <dimen name="astro_hop_icon_button_width">32dp</dimen>
+</resources>

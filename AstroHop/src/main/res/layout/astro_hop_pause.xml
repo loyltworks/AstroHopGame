@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Clickable, so touches never reach the game behind the scrim -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/astro_hop_scrim_modal"
+    android:clickable="true"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:focusable="true"
+    android:scrollbars="none">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/pauseCard"
+            android:layout_width="@dimen/astro_hop_modal_card_width"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginVertical="12dp"
+            android:background="@drawable/astro_hop_card_pause"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                style="@style/AstroHopText"
+                android:layout_marginBottom="4dp"
+                android:text="@string/astro_hop_paused"
+                android:textSize="22sp" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/soundSwitch"
+                style="@style/AstroHopSwitch"
+                android:text="@string/astro_hop_sound_effects" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/hapticsSwitch"
+                style="@style/AstroHopSwitch"
+                android:text="@string/astro_hop_haptics" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/reduceMotionSwitch"
+                style="@style/AstroHopSwitch"
+                android:text="@string/astro_hop_reduce_motion" />
+
+            <TextView
+                android:id="@+id/resumeButton"
+                style="@style/AstroHopButton"
+                android:backgroundTint="@color/astro_hop_cyan"
+                android:text="@string/astro_hop_resume" />
+
+            <TextView
+                android:id="@+id/pauseStagesButton"
+                style="@style/AstroHopButton.Secondary"
+                android:text="@string/astro_hop_stage_select" />
+
+            <TextView
+                android:id="@+id/pauseExitButton"
+                style="@style/AstroHopButton.Secondary"
+                android:background="@drawable/astro_hop_pill_exit"
+                android:text="@string/astro_hop_back_to_play_zone"
+                android:textColor="@color/astro_hop_text_exit" />
+        </LinearLayout>
+    </FrameLayout>
+</ScrollView>

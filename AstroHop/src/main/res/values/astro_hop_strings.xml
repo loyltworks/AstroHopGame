@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="astro_hop_title">ASTRO HOP</string>
+    <string name="astro_hop_stage_info">%1$s • Target %2$d pt</string>
+    <string name="astro_hop_best">BEST %1$d  •  %2$d pt</string>
+    <string name="astro_hop_lock" translatable="false">🔒</string>
+    <string name="astro_hop_stage_number">Stage %1$d</string>
+    <string name="astro_hop_stage_locked">Stage %1$d, locked</string>
+    <string name="astro_hop_endless">∞ Endless Mode</string>
+    <string name="astro_hop_endless_locked">∞ Endless (Clear Stage 10)</string>
+    <string name="astro_hop_launch_stage">Launch Stage %1$d</string>
+    <string name="astro_hop_launch_endless">Launch Endless</string>
+    <string name="astro_hop_back_to_play_zone">Back to Play Zone</string>
+
+    <string name="astro_hop_hud_altitude">S%1$d • %2$d/%3$d</string>
+    <string name="astro_hop_hud_endless">∞ ENDLESS</string>
+    <string name="astro_hop_combo">x%1$d COMBO</string>
+
+    <string name="astro_hop_paused">PAUSED</string>
+    <string name="astro_hop_sound_effects">Sound Effects</string>
+    <string name="astro_hop_haptics">Haptics</string>
+    <string name="astro_hop_reduce_motion">Reduce Motion</string>
+    <string name="astro_hop_resume">Resume</string>
+    <string name="astro_hop_stage_select">Stage Select</string>
+
+    <string name="astro_hop_back">Back</string>
+    <string name="astro_hop_stage_cleared">Stage %1$d Clear!</string>
+    <string name="astro_hop_galaxy_cleared">Galaxy Cleared!</string>
+    <string name="astro_hop_cleared_summary">Score %1$d • Altitude %2$d pt</string>
+    <string name="astro_hop_next_stage">Next Stage</string>
+    <string name="astro_hop_play_endless">Play Endless Mode</string>
+    <string name="astro_hop_stages">Stages</string>
+    <string name="astro_hop_game_over">So Close!</string>
+    <string name="astro_hop_game_over_summary">%1$s\nScore %2$d • Best %3$d</string>
+    <string name="astro_hop_try_again">Try Again</string>
+    <string name="astro_hop_cause_fell">Fell into the cosmos</string>
+    <string name="astro_hop_cause_hazard">Hit a cosmic hazard</string>
+    <string name="astro_hop_cause_gate">Hit a pulsing gate</string>
+
+    <string name="astro_hop_pause">Pause</string>
+    <string name="astro_hop_mute">Mute sound</string>
+    <string name="astro_hop_unmute">Turn sound on</string>
+    <string name="astro_hop_game_area">Game area. Drag to move, tap to fire.</string>
+    <plurals name="astro_hop_fire_laser">
+        <item quantity="one">Fire laser, %1$d charge left</item>
+        <item quantity="other">Fire laser, %1$d charges left</item>
+    </plurals>
+</resources>
